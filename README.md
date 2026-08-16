@@ -1,16 +1,13 @@
-## Hi there 👋
+I'm Yim AyuVadna, a software engineer from Cambodia.
 
-<!--
-**YimAyuVadna/YimAyuVadna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I design and build whatever I can imagine.
 
-Here are some ideas to get you started:
+If an idea pops into my head, chances are I'll build it and ship it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My main tech stack is React, TypeScript, Laravel, and Framer Motion. My favorite tools are Figma, Apple Notes, and Procreate on my iPad.
+
+Fun facts:
+
+* I love animals
+* I like drinking tea and coffee
+* I like reading books
