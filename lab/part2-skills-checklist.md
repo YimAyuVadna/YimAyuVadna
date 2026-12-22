@@ -2,7 +2,7 @@
 
 **Lab:** 1.3.6 Research Portfolio Requirements · **Name:** [YimAyuVadna](https://github.com/YimAyuVadna) · **Region searched:** Phnom Penh, Cambodia (junior roles)
 
-*Part of Lab 1.3.6 — see also [Part 1: Research Data Analyst Portfolios](./1.3.6-research-portfolio-requirements.md).*
+*Part of Lab 1.3.6 — see also [Part 1: Research Data Analyst Portfolios](./part1-portfolio-research.md).*
 
 > **Career direction:** My main interest is full-stack web/mobile development and UI/UX design. The lab focuses on data analyst skills, and those same habits (structuring clean data, querying databases, visualizing metrics clearly, and framing user problems) carry over directly into building data-driven apps and dashboards.
 
